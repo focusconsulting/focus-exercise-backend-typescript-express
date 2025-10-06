@@ -7,11 +7,6 @@ generator client {
   provider = "prisma-client-js"
 }
 
-model Benefit {
-  id     Int     @id @default(autoincrement())
-  name   String
-}
-
 model Employee {
   id              Int     @id @default(autoincrement())
   firstName       String
