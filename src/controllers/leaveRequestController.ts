@@ -4,8 +4,8 @@ export class LeaveRequestController {
     // TODO:    Implement me
     //          Accepts a leave_start_date, leave_end_date, employee_id and creates an Application
     //          with those properties.  It should then return the new application with a status code of 200.
-    //          If any of the properties are missing in the request body, it should return the new application
-    //          with a status code of 400 and a message indicating which properties are missing.
+    //          If any of the properties are missing in the request body, it should not return the new application
+    //          but a status code of 400 and a message indicating which properties are missing.
     //
     // You will need to implement a new model for this handler
 
