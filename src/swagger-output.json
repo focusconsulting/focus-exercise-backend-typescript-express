@@ -12,26 +12,6 @@
     ]
   },
   "paths": {
-    "/benefits": {
-      "get": {
-        "summary": "Fetch benefits",
-        "responses": {
-          "200": {
-            "description": "Returns a list of Benefits.",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/Benefit"
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
     "/employees/{id}": {
       "get": {
         "summary": "Fetch an employee by id",
@@ -114,17 +94,6 @@
   },
   "components": {
     "schemas": {
-      "Benefit": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "number"
-          },
-          "name": {
-            "type": "string"
-          }
-        }
-      },
       "Employee": {
         "type": "object",
         "properties": {
